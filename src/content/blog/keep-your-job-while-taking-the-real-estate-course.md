@@ -15,11 +15,11 @@ faq:
   - q: "Do I need to tell my employer I'm taking the course?"
     a: "That's your call. Check your employment agreement for anything about outside work, especially once you're licensed and start taking clients."
 sources:
-  - title: "Salesperson Licensing Course, Nova Scotia Association of REALTORS"
+  - title: "Salesperson Licensing Course, Nova Scotia Association of REALTORS®"
     url: "https://www.nsrealtors.ca/NSREALTORS/NSREALTORS/Content/BecomeaRealtor/salepersonlicensingcourses/Salesperson-Licensing-Course-20.aspx"
   - title: "Licensing Exams, Nova Scotia Real Estate Commission"
     url: "https://nsrec.ns.ca/licensing-exams"
-  - title: "How long does it take to become a Realtor in Nova Scotia, Century 21 Optimum Realty"
+  - title: "How long does it take to become a REALTOR® in Nova Scotia, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-long-does-it-take-to-become-a-realtor-in-nova-scotia"
 ---
 

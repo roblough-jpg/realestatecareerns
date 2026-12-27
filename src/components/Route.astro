@@ -5,13 +5,15 @@ const brokeragePost = (await getPosts()).find((p) => p.id === 'questions-to-ask-
 // Until the brokerage post is published, this step links to the Optimum page instead.
 const brokerageHref = brokeragePost ? `/blog/${brokeragePost.id}/` : OPTIMUM.whyJoin;
 // The licensing path is a real sequence, so it is drawn as one.
-// Facts from Century 21 Optimum Realty's guides (Jan 2026). Verify with NSREC/NSAR before launch.
+// Facts checked against NSREC "How to Get Licensed", the NSREC fee schedule and NSAR (2026-12-27). See kb/facts.md.
 const stops = [
-  { name: 'Check you qualify', detail: '19 or older, high school or equivalent, background check, English requirement.', meta: 'Before you enrol', href: OPTIMUM.howTo },
-  { name: 'Take the licensing course', detail: 'The Salesperson Licensing Course through NSAR, self-paced online or a 16-week class.', meta: 'Up to 6 months, from $3,418.86', href: OPTIMUM.course },
-  { name: 'Pass the exam', detail: 'The provincial licensing exam set by the Nova Scotia Real Estate Commission.', meta: 'Within 12 months of the course', href: OPTIMUM.howLong },
-  { name: 'Choose a brokerage', detail: 'You can’t trade on your own in Nova Scotia. Your broker signs your licence application.', meta: 'Start talking early', href: brokerageHref },
-  { name: 'Get licensed', detail: 'Apply to NSREC, add errors and omissions insurance, and join NSAR and CREA.', meta: '6 to 12 months in total', href: OPTIMUM.cost2026 },
+  { name: 'Check you qualify', detail: '19 or older, high school or an approved equivalent, and eligible to work in Canada.', meta: 'Before you start', href: 'https://nsrec.ns.ca/licensees/licensing/first-time-applicants' },
+  { name: 'Meet the English requirement', detail: 'CELPIP-G level 7 or higher in all four parts, before you register for the course.', meta: 'About $330 with tax', href: 'https://nsrec.ns.ca/licensees/licensing/first-time-applicants' },
+  { name: 'Take the licensing course', detail: 'The Salesperson Licensing Course through NSAR: self-paced online or 16 weeks instructor-led.', meta: 'Up to 6 months, from $3,418.86', href: OPTIMUM.course },
+  { name: 'Pass the exam', detail: 'At least 70.4%, within 12 months of finishing the course. Two attempts.', meta: '$114 exam fee', href: 'https://www.nsrec.ns.ca/licensing-exams' },
+  { name: 'Choose a brokerage and apply', detail: 'Your broker signs your licence application. Apply within six months of passing.', meta: '$609.90 licence and Recovery Fund', href: brokerageHref },
+  { name: 'Insurance and education', detail: 'Show proof of errors and omissions insurance before you trade, and complete any required education courses.', meta: 'Before you trade', href: 'https://nsrec.ns.ca/licensees/licensing/first-time-applicants' },
+  { name: 'Join NSAR and CREA', detail: 'Separate from your licence. You join if your brokerage is a member, and membership is what makes you a REALTOR®.', meta: 'Membership, not licensing', href: OPTIMUM.cost2026 },
 ];
 ---
 <ol class="route" aria-label="The path to a Nova Scotia real estate licence">

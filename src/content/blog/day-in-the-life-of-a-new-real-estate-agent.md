@@ -13,7 +13,7 @@ faq:
   - q: "What do new agents spend the most time on?"
     a: "Reaching out to people they know, following up, and learning the forms and process. Showings and offers grow as the client list does."
 sources:
-  - title: "How long does it take to become a Realtor in Nova Scotia, Century 21 Optimum Realty"
+  - title: "How long does it take to become a REALTOR® in Nova Scotia, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-long-does-it-take-to-become-a-realtor-in-nova-scotia"
 ---
 

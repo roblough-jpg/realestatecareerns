@@ -15,9 +15,9 @@ faq:
   - q: "Is part-time a good way to start?"
     a: "It can be a bridge while you build savings and a client list. Set a date to decide whether to go full-time, so part-time doesn't become a slow drift."
 sources:
-  - title: "How much does it cost to become a Realtor in Nova Scotia, 2026 guide, Century 21 Optimum Realty"
+  - title: "How much does it cost to become a REALTOR® in Nova Scotia, 2026 guide, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-much-does-it-cost-to-become-a-realtor-in-nova-scotia-2026-guide"
-  - title: "How long does it take to become a Realtor in Nova Scotia, Century 21 Optimum Realty"
+  - title: "How long does it take to become a REALTOR® in Nova Scotia, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-long-does-it-take-to-become-a-realtor-in-nova-scotia"
 ---
 

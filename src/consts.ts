@@ -3,7 +3,7 @@ export const SITE = {
   name: 'Real Estate Career NS',
   url: 'https://realestatecareerns.ca',
   description:
-    'Straight answers about becoming a realtor in Nova Scotia and building a real estate career here, from a broker with 25 years in the business.',
+    'Straight answers about becoming a REALTOR® in Nova Scotia and building a real estate career here, from a broker with 25 years in the business.',
   presentedBy: 'Century 21 Optimum Realty',
   presentedByUrl: 'https://optimumrealty.c21.ca/',
   locale: 'en_CA',

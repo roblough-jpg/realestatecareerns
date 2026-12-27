@@ -13,7 +13,7 @@ faq:
   - q: "Does a higher commission split always mean more money?"
     a: "No. Add up every fee you pay, including desk, technology and franchise fees, then compare what's left at the number of deals you realistically expect to close."
 sources:
-  - title: "How to become a Realtor in Nova Scotia, Century 21 Optimum Realty"
+  - title: "How to become a REALTOR® in Nova Scotia, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-to-become-a-realtor-in-nova-scotia"
   - title: "Why join Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/join-century-21-optimum-realty-real-estate-careers-in-nova-scotia"

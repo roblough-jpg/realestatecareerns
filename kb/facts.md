@@ -98,3 +98,25 @@ Sources: https://nsrec.ns.ca/licensees/licensing/licence-changes and https://nsr
 | Agents typically earn about 2% per end (one side: buyer or seller), give or take; commission is negotiated | Rob's statement, 2026-11-07 | Rob's statement |
 | Nova Scotia average home price, October 2026: $468,050 | Rob's statement, 2026-11-07 | Rob's statement |
 | Halifax-Dartmouth average home price, October 2026: $624,740 | Rob's statement, 2026-11-07 | Rob's statement |
+
+## Licensing and fees re-checked 2026-12-27 (supersedes older rows above where they differ)
+
+Sources: NSREC "How to Get Licensed" (https://nsrec.ns.ca/licensees/licensing/first-time-applicants), NSREC Licensing Exams, NSREC Licensing Forms & Fee Schedule (revised May 4, 2026), NSREC News Bulletin Dec 23, 2026, NSAR Fee Schedule 2025 PDF, NSAR "Real Estate as a Professional Career 2026" PDF, celpip.ca.
+
+| Fact | Status |
+| --- | --- |
+| Eligibility: 19+, eligible to work in Canada (citizen, permanent resident or valid work visa), high school or Registrar-approved equivalent, proficient in English | VERIFIED (NSREC) |
+| English: CELPIP-G level 7+ in all four parts on one score report, before course registration, no exceptions, scores valid 2 years | VERIFIED (NSREC) |
+| CELPIP-G fee: $290 + tax (2024 notice); some celpip.ca pages show $299 + tax | VERIFIED (celpip.ca), range used |
+| Exam: 70.4% pass mark, 150 minutes on ProctorU, two attempts, within 12 months of course completion | VERIFIED (NSREC) |
+| Exam fee: $100 + tax = $114 | VERIFIED (NSREC) |
+| Apply for licence within six months of passing the exam; broker or managing associate broker signs | VERIFIED (NSREC, NSAR) |
+| New salesperson licence: $435 licence + $100 Recovery Fund + $74.90 HST (14%) = $609.90 | VERIFIED (NSREC fee schedule) |
+| Criminal record check: MyBackCheck discounted $33 + tax, regular $55 + tax; must be under six months old | VERIFIED (NSREC) |
+| E&O insurance mandatory, bought through NSAR; restricted licence until NSAR receipt is sent to NSREC | VERIFIED (NSREC) |
+| Join NSAR if your broker is a member (membership is separate from licensing) | VERIFIED (NSAR 2026 career PDF) |
+| NSAR 2025 fees (before tax): joining $786, quarterly dues $117.25; CREA joining $200, quarterly $77.50; E&O joining $100, premium $461.70; dues pro-rated; monthly fees not published | VERIFIED (NSAR 2025 fee schedule) — check for a 2026/2027 schedule |
+| From Jan 1, 2027: new licensees licensed Jan 1 to June 30 are no longer exempt from that year's CPE; CPE deadline moves to June 20 | VERIFIED (NSREC bulletin Dec 23, 2026) |
+| NSAR requires payment to complete course registration; NSAR pages do not mention student loans either way | VERIFIED (NSAR). The old "not eligible for student loans" claim is unverified and no longer used |
+
+The cost calculator uses this section.

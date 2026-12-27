@@ -66,5 +66,5 @@ Add these to the [10 questions to ask a brokerage](/blog/questions-to-ask-a-brok
 ## What should I do next?
 
 - **Talk to agents on teams and agents who work solo.** Ask what they'd choose again.
-- **Read [how much realtors make in Nova Scotia](/blog/how-much-do-realtors-make-in-nova-scotia/)** to see how splits change what you take home.
+- **Read [how much REALTORS® make in Nova Scotia](/blog/how-much-do-realtors-make-in-nova-scotia/)** to see how splits change what you take home.
 - **Ask me below.** I'll talk it through with you, whichever way you're leaning.

@@ -17,9 +17,9 @@ faq:
 sources:
   - title: "Real estate agents and salespersons wages, Nova Scotia, Job Bank (Government of Canada)"
     url: "https://www.jobbank.gc.ca/wagereport/occupation/6176"
-  - title: "How much does it cost to become a Realtor in Nova Scotia, 2026 guide, Century 21 Optimum Realty"
+  - title: "How much does it cost to become a REALTOR® in Nova Scotia, 2026 guide, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-much-does-it-cost-to-become-a-realtor-in-nova-scotia-2026-guide"
-  - title: "How long does it take to become a Realtor in Nova Scotia, Century 21 Optimum Realty"
+  - title: "How long does it take to become a REALTOR® in Nova Scotia, Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/how-long-does-it-take-to-become-a-realtor-in-nova-scotia"
 ---
 
@@ -53,7 +53,7 @@ Answer each one honestly. Count your clear "yes" answers.
 
 ## And the honest cons
 
-- **Commission only.** No sales, no pay. Job Bank lists a Nova Scotia median of about $51,600 a year for real estate agents, but the range runs from about $36,000 to $152,000, and first-year agents usually sit at the low end. I break this down in [how much realtors make in Nova Scotia](/blog/how-much-do-realtors-make-in-nova-scotia/).
+- **Commission only.** No sales, no pay. Job Bank lists a Nova Scotia median of about $51,600 a year for real estate agents, but the range runs from about $36,000 to $152,000, and first-year agents usually sit at the low end. I break this down in [how much REALTORS® make in Nova Scotia](/blog/how-much-do-realtors-make-in-nova-scotia/).
 - **Slow start.** It often takes a few months before your first deal closes and you're paid.
 - **Upfront and yearly costs.** In 2026 the online licensing course alone is about $3,420, before the licence, memberships and insurance. Try the [licensing cost calculator](/tools/licensing-cost-calculator/) for your own number.
 - **It's a business, not a job.** Marketing, bookkeeping and setting money aside for tax are on you.
