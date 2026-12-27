@@ -4,7 +4,7 @@ description: "A Nova Scotia broker's advice for new agents after 25 years in rea
 track: getting-licensed
 answer: "If I started in real estate today, I'd do three things from day one: learn beside an experienced agent, stay in touch with every past client, and tell everyone I know that I'm licensed. The tools have changed completely since I started, but those habits haven't. And I'd choose a brokerage where the broker is available and answers when you need help."
 published: 2026-12-27
-draft: true
+draft: false
 faq:
   - q: "What's the best thing a new real estate agent can do?"
     a: "Learn from an experienced agent. I spent my first six months working under an experienced agent, and it helped me more than anything else in my first year."
