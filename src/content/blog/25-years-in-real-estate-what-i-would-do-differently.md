@@ -5,6 +5,7 @@ track: getting-licensed
 answer: "If I started in real estate today, I'd do three things from day one: learn beside an experienced agent, stay in touch with every past client, and tell everyone I know that I'm licensed. The tools have changed completely since I started, but those habits haven't. And I'd choose a brokerage where the broker is available and answers when you need help."
 published: 2026-12-27
 draft: false
+series: brokers-desk
 faq:
   - q: "What's the best thing a new real estate agent can do?"
     a: "Learn from an experienced agent. I spent my first six months working under an experienced agent, and it helped me more than anything else in my first year."
@@ -41,6 +42,8 @@ Start a simple list on day one, with every client, and a plan to reach out to ea
 ## How does other experience help you sell real estate?
 
 I use my years as a home inspector to help buyers and sellers spot potential issues before they buy or sell. Knowing what a problem looks like, and what it might mean, makes me better at protecting my clients.
+
+That experience helps me recognize possible concerns. It doesn't replace an independent professional home inspection, and I still recommend one to every buyer.
 
 You don't need to have been an inspector to use the same idea. Whatever you did before real estate, nursing, trades, teaching, sales, it gave you knowledge your clients can use. Figure out what that is and lead with it.
 

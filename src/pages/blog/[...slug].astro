@@ -50,6 +50,7 @@ const faq = d.faq.length
   <header class="article-head">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href={trackLink.url}>{trackLink.name}</a></nav>
+      {d.series === 'brokers-desk' && <p class="eyebrow series-tag"><a href="/from-the-brokers-desk/">From the Broker’s Desk</a></p>}
       <h1 class="prose">{d.title}</h1>
       <p class="byline">By <a href="/about/">{AUTHOR.name}</a>, {AUTHOR.jobTitle}. Updated <time datetime={(d.updated ?? d.published).toISOString()}>{fmt(d.updated ?? d.published)}</time></p>
     </div>
