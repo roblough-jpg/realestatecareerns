@@ -4,7 +4,7 @@ description: "How to pass the Nova Scotia real estate licensing exam: the 70.4% 
 track: getting-licensed
 answer: "To pass the Nova Scotia real estate licensing exam you need at least 70.4%, within 12 months of finishing the Salesperson Licensing Course, and you get two attempts. The exam is written online through ProctorU, with 150 minutes to finish. Study the course material itself, book your exam while it's fresh, and treat the first attempt as the one that counts."
 published: 2026-12-27
-draft: true
+draft: false
 faq:
   - q: "What is the pass mark for the Nova Scotia real estate exam?"
     a: "70.4%. That is the pass mark the Nova Scotia Real Estate Commission sets for the salesperson licensing exam."
