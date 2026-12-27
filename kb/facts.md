@@ -120,3 +120,6 @@ Sources: NSREC "How to Get Licensed" (https://nsrec.ns.ca/licensees/licensing/fi
 | NSAR requires payment to complete course registration; NSAR pages do not mention student loans either way | VERIFIED (NSAR). The old "not eligible for student loans" claim is unverified and no longer used |
 
 The cost calculator uses this section.
+| Salesperson exam booking: at least 72 hours ahead; available 24 hours a day, 7 days a week; you're invoiced by email for the $114 fee and pay in the NSREC Licensee Portal | VERIFIED (NSREC Licensing Exams, 2026-12-27) |
+| Exam accommodation requests go in writing to the Registrar before you register for the exam | VERIFIED (NSREC How to Get Licensed, 2026-12-27) |
+| If you fail both attempts, wait one year from your last day of class before retaking the course | VERIFIED (NSREC How to Get Licensed, 2026-12-27) |
