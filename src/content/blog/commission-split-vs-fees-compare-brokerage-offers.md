@@ -1,11 +1,14 @@
 ---
 title: "Commission Split vs. Fees: How to Compare Brokerage Offers Fairly"
-description: "Comparing brokerage offers in Nova Scotia? How to weigh commission splits against desk, technology and franchise fees using your own numbers."
+description: "The difference between a brokerage fee and a commission, and how to compare brokerage offers in Nova Scotia using your own numbers, not the headline split."
 track: both
 answer: "To compare brokerage offers fairly, add up everything you would pay each brokerage in a year, including the split, caps, desk fees, technology fees, franchise or transaction fees, at the number of deals you realistically expect to close. Then compare what you keep, not the headline split. A higher split with high monthly fees can leave you with less, especially in a slow year."
 published: 2026-11-01
+updated: 2026-12-27
 draft: false
 faq:
+  - q: "What's the difference between a brokerage fee and a commission?"
+    a: "Commission is what the client pays when a deal closes, a negotiated share of the sale price that goes to the brokerage and is then split with you. Brokerage fees are what you pay your brokerage to work there, such as monthly desk, technology or franchise fees and per-deal fees. Commission depends on closing deals; most brokerage fees are due whether you close or not."
   - q: "Is a 100% commission brokerage always better?"
     a: "No. You usually pay higher fixed fees, and you pay them whether you sell or not. It can suit a high-volume agent with a steady pipeline and can cost a newer agent more than a split."
   - q: "What's a commission cap?"
@@ -16,6 +19,15 @@ sources:
   - title: "Join Century 21 Optimum Realty"
     url: "https://optimumrealty.c21.ca/join-century-21-optimum-realty-real-estate-careers-in-nova-scotia"
 ---
+
+## What's the difference between a brokerage fee and a commission?
+
+They move money in opposite directions.
+
+- **Commission** is what your client pays when a deal closes. It's a negotiated share of the sale price, paid to your brokerage, which then pays you your share under your agreement. No closing, no commission.
+- **Brokerage fees** are what you pay your brokerage to work there: monthly desk or office fees, technology fees, franchise or royalty fees, and sometimes a fee on each deal. Most of them are due every month, whether you close anything or not.
+
+The **split** connects the two. It's the share of each commission the brokerage keeps. So every brokerage offer is really two numbers: how much of each commission you keep, and how much you pay in fees regardless.
 
 Every brokerage leads with its best number. One offers a bigger split, another a lower monthly fee, a third a cap. The only fair way to compare them is to run your own year through each offer and see what you keep.
 
