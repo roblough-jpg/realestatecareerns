@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { getPosts } from '../lib/posts';
+import { AUTHOR } from '../consts';
+
+const posts = (await getPosts()).filter((p) => p.data.series === 'brokers-desk');
+// Coming articles in the series. Each one is written from Rob's own answers.
+const planned = [
+  'What Five Years as a Home Inspector Taught Me About Real Estate',
+  'The Biggest Mistake I Made as a New Real Estate Agent',
+  'What Owning Four Brokerages Has Taught Me',
+  'Why Some Talented Real Estate Agents Fail',
+  'What I Look for When Interviewing a New Agent',
+  'Why I Still Answer My Phone After Business Hours',
+  'What I Wish Every New Agent Understood About Their First Year',
+  'Why I Built BrokerageFlow',
+  'What I Would Look for in a Brokerage If I Were an Agent Today',
+];
+---
+<Base
+  title="From the Broker’s Desk"
+  description="Real experience and honest advice from Rob Lough, Broker/Owner of Century 21 Optimum Realty, after 25 years in Nova Scotia real estate."
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'From the Broker’s Desk', url: '/from-the-brokers-desk/' }]}
+>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Real Estate Career NS</p>
+      <h1>From the Broker’s Desk</h1>
+      <p class="hero-lede">Real experience. Honest advice.</p>
+      <p class="byline-hero">By {AUTHOR.name} | {AUTHOR.jobTitle}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <ul class="answers">
+        {posts.map((p) => (
+          <li><a href={`/blog/${p.id}/`}>{p.data.title}</a><p>{p.data.description}</p></li>
+        ))}
+        {planned.filter((t) => !posts.some((p) => p.data.title.startsWith(t))).map((t) => (<li class="planned"><span>{t}</span><p>Coming soon</p></li>))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <LeadForm
+        heading="Want to talk it through?"
+        intro="Ask Rob about anything in the series, or about your own next step in real estate."
+      />
+    </div>
+  </section>
+</Base>

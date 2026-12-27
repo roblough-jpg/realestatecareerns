@@ -13,6 +13,7 @@ const blog = defineCollection({
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
     draft: z.boolean().default(false),
+    series: z.enum(['brokers-desk']).optional(), // "From the Broker's Desk" personal series
   }),
 });
 
